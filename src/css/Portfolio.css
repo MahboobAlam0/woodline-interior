@@ -1,0 +1,135 @@
+/* ULTRA-PREMIUM PORTFOLIO STYLES */
+
+.portfolio-premium {
+  padding-top: var(--header-height);
+  background-color: var(--background-light);
+  min-height: 100vh;
+}
+
+.portfolio-header-minimal {
+  text-align: center;
+  padding: 120px 20px 80px;
+  background-color: var(--background-dark);
+  /* Added for Header Contrast */
+}
+
+.portfolio-subtitle {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: var(--secondary-color);
+  margin-bottom: 20px;
+}
+
+.portfolio-header-minimal h1 {
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  color: var(--text-light);
+  /* White text */
+  font-weight: 400;
+  margin: 0;
+}
+
+/* --- Masonry Grid (CSS Columns) --- */
+.portfolio-masonry-container {
+  max-width: var(--spacing-container);
+  margin: 0 auto;
+  padding: 0 20px 150px;
+}
+
+.masonry-grid {
+  column-count: 3;
+  column-gap: 40px;
+}
+
+.masonry-brick {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 40px;
+  break-inside: avoid;
+}
+
+.brick-content {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: var(--background-dark);
+}
+
+.brick-content img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1), opacity 0.5s ease;
+}
+
+.brick-content:hover img {
+  transform: scale(1.05);
+  opacity: 0.8;
+}
+
+/* Minimal Overlay (No Text) */
+.brick-overlay-minimal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.2);
+  /* Subtle dim on hover */
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.brick-content:hover .brick-overlay-minimal {
+  opacity: 1;
+}
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+  .masonry-grid {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .masonry-grid {
+    column-count: 1;
+  }
+
+  .portfolio-header-minimal h1 {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-header-minimal {
+    padding: 90px 20px 40px;
+  }
+
+  .portfolio-header-minimal h1 {
+    font-size: 2.5rem;
+    line-height: 1.1;
+  }
+
+  .portfolio-subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+  }
+
+  /* Force single column masonry */
+  .masonry-grid {
+    column-count: 1;
+    column-gap: 0;
+  }
+
+  .masonry-brick {
+    margin-bottom: 20px;
+  }
+
+  .portfolio-masonry-container {
+    padding-bottom: 80px;
+  }
+}

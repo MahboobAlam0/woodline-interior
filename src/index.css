@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root {
+  /* Premium Color Palette - DARK MODE */
+  --primary-color: #ffffff;
+  /* Text is now White */
+  --secondary-color: #d4af37;
+  /* Richer Gold */
+  --secondary-hover: #b08d55;
+  --accent-color: #1a1a1a;
+  /* Darker accent */
+
+  --text-dark: #f5f5f7;
+  /* Primary text is now Light Gray */
+  --text-light: #f5f5f7;
+  /* Secondary text also Light */
+  --text-muted: #a1a1aa;
+  /* Muted text */
+
+  /* Backgrounds */
+  --background-light: #0B0F19;
+  /* DEEP OBSIDIAN (Main BG) */
+  --background-cream: #111520;
+  /* Slightly lighter dark */
+  --background-dark: #05070a;
+  /* Darker for contrast */
+
+  --overlay-dark: rgba(0, 0, 0, 0.85);
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --shadow-soft: 0 10px 40px -10px rgba(0, 0, 0, 0.5);
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Lato', sans-serif;
+
+  /* Spacing */
+  --spacing-container: 1280px;
+  --section-padding: 100px 20px;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background-color: var(--background-light);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  /* Prevents white gap on right scroll */
+  width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: var(--font-body);
+  transition: all 0.3s ease;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
